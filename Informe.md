@@ -91,3 +91,8 @@ Al haber obtenido estos resultados, nos damos cuenta que la búsqueda usando un 
 En el apartado visual tendremos una página en donde podremos insertar nuestra imagen que queremos buscar, además del número de resultados que deseamos.
 Una vez realizado eso, le damos a cagar y nos redirigirá a otra pagina en donde podemos observar las imágenes iguales o similares a la que cargamos que tendremos en nuestra base de datos.
 </p>
+
+<h6 id="Video">6. Video</h6>
+<p>
+Este es el link del video subido a google drive: https://drive.google.com/file/d/13FU3e9OCeQTDcywpNarFgHiSo6J57kkS/view?usp=sharing
+</p>
